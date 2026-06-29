@@ -1,0 +1,105 @@
+# GaugeCross .gitignore
+# started this jan 2024, added stuff as i broke things
+# -- Marek
+
+# compiled stuff
+*.pyc
+*.pyo
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.out
+dist/
+build/
+target/
+*.egg-info/
+*.egg
+.eggs/
+
+# manifest cache blobs (DO NOT commit these, Fatima will kill me again)
+manifest_cache/
+*.manifest.blob
+*.manifest.gz
+cache/blobs/
+.cache/
+blob_tmp/
+*.cached
+
+# go build artifacts
+*.test
+*.bench
+vendor/
+
+# node (shouldn't be node stuff in here but Dmitri added a dashboard in week 3 and now here we are)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.npm/
+.yarn/
+package-lock.json
+
+# env files -- NEVER commit these
+.env
+.env.local
+.env.*.local
+*.env
+secrets.yaml
+secrets.yml
+# TODO: convince Bogdan to use vault instead of yaml files, JIRA-8827
+
+# IDE junk
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.iml
+
+# logs
+logs/
+*.log
+*.log.*
+
+# the Volodymyr directory. i don't know. it appeared. don't touch it. it somehow makes
+# the timetable sync work and nobody has looked inside since March 14.
+# -- asked about it in standup twice, nobody claimed it. leaving it out of git forever.
+/tmp/Volodymyr/
+Volodymyr/
+
+# test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+*.prof
+coverage.xml
+test_output/
+tmp_fixtures/
+
+# border crossing schedule exports (these get big, up to 2GB sometimes wtf)
+exports/schedules/
+*.schedule.export
+*.timetable.gz
+przejazd_tmp/
+
+# DB local stuff
+*.sqlite
+*.sqlite3
+*.db
+migration_lock.tmp
+
+# docker leftovers
+.docker/
+docker-compose.override.yml
+
+# temp stuff i keep creating at 2am and forgetting
+scratch/
+notes/
+my_notes/
+TODO.txt
+FIXME.md
+wip/
+# nicht committen!!
